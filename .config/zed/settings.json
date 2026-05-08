@@ -1,5 +1,19 @@
 {
+  "disable_ai": true,
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
   "agent": {
+    "dock": "right",
     "default_profile": "write",
     "default_model": {
       "provider": "copilot_chat",
@@ -45,6 +59,12 @@
     "dark": "Colored Zed Icons Theme Dark"
   },
   "languages": {
+    "CSS": {
+      "language_servers": [
+        "tailwindcss-intellisense-css",
+        "!vscode-css-language-server"
+      ]
+    },
     "JavaScript": {
       "language_servers": [
         "deno",
