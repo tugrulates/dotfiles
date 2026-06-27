@@ -123,5 +123,6 @@
     "allowUnsandboxedCommands": false
   },
   "alwaysThinkingEnabled": true,
-  "effortLevel": "high"
+  "effortLevel": "high",
+  "theme": "auto"
 }
