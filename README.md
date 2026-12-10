@@ -10,12 +10,6 @@ the structure of this repository as a guide to creating your own dotfiles.
 - Clone the repository.
 - Setup symlinks from user directory to cloned directory: `init.sh`
 
-## Agent configuration
-
-- Custom instructions for coding agents.
-- Design, Build, Fix, Document, and Review agents for coding.
-- Route agent for task delegation.
-
 ## Editor settings
 
 - Personal user settings for [VS Code](https://code.visualstudio.com)

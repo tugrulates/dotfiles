@@ -1,8 +1,14 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "alwaysThinkingEnabled": true,
+  "enabledPlugins": {
+    "architect@skills-dir": false
+  },
+  "effortLevel": "high",
   "env": {
     "DISABLE_ERROR_REPORTING": "1",
-    "DISABLE_TELEMETRY": "1"
+    "DISABLE_TELEMETRY": "1",
+    "DO_NOT_TRACK": "1"
   },
   "permissions": {
     "allow": [
@@ -122,7 +128,7 @@
     "autoAllowBashIfSandboxed": false,
     "allowUnsandboxedCommands": false
   },
-  "alwaysThinkingEnabled": true,
-  "effortLevel": "high",
-  "theme": "auto"
+  "skipWorkflowUsageWarning": true,
+  "theme": "auto",
+  "tui": "fullscreen"
 }
