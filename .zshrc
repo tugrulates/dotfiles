@@ -51,6 +51,7 @@ install_custom_plugin zsh-history-substring-search
 install_custom_plugin zsh-syntax-highlighting
 bindkey '^[[1;2A' history-substring-search-up
 bindkey '^[[1;2B' history-substring-search-down
+bindkey '^[[3;3~' kill-word
 if [ -d $ZSH ]; then
     ZSH_THEME=""
     source $ZSH/oh-my-zsh.sh
