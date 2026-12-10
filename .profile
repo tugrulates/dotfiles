@@ -25,9 +25,9 @@ export EDITOR
 export GPG_TTY=$(tty)
 
 # telemetry
-export DO_NOT_TRACK=true
+export DO_NOT_TRACK=1
 export DISABLE_TELEMETRY=1
 export ASTRO_TELEMETRY_DISABLED=1
-export GH_TELEMETRY=false
-export GLAB_SEND_TELEMETRY=false
+export GH_TELEMETRY=0
+export GLAB_SEND_TELEMETRY=0
 export VERCEL_TELEMETRY_DISABLED=1
