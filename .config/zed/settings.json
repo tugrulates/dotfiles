@@ -1,5 +1,7 @@
 {
-  "disable_ai": true,
+  "format_on_save": "on",
+  "cli_default_open_behavior": "new_window",
+  "disable_ai": false,
   "project_panel": {
     "dock": "left"
   },
@@ -131,7 +133,7 @@
   },
   "theme": {
     "mode": "system",
-    "light": "Dracula Light (Alucard)",
+    "light": "Dracula Light (Alucard",
     "dark": "Dracula"
   },
   "ui_font_family": "Fira Sans",
