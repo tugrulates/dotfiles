@@ -3,7 +3,7 @@
   "attribution": {
     "commit": "",
     "pr": "",
-    "sessionUrl": false
+    "sessionUrl": true
   },
   "env": {
     "DISABLE_ERROR_REPORTING": "1",
