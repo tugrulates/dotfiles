@@ -1,15 +1,16 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
-  "alwaysThinkingEnabled": true,
-  "enabledPlugins": {
-    "architect@skills-dir": false
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
   },
-  "effortLevel": "high",
   "env": {
     "DISABLE_ERROR_REPORTING": "1",
     "DISABLE_TELEMETRY": "1",
     "DO_NOT_TRACK": "1"
   },
+  "includeGitInstructions": false,
   "permissions": {
     "allow": [
       "Bash(awk:*)",
@@ -33,7 +34,6 @@
       "Bash(git diff-parent:*)",
       "Bash(git diff:*)",
       "Bash(git log:*)",
-      "Bash(git push:*)",
       "Bash(git remote -v:*)",
       "Bash(git restore:*)",
       "Bash(git rev-parse:*)",
@@ -58,7 +58,6 @@
       "Bash(tree:*)",
       "Bash(uniq:*)",
       "Bash(wc:*)",
-      "Read(~/.agents)",
       "WebFetch(domain:api.github.com)",
       "WebFetch(domain:code.claude.com)",
       "WebFetch(domain:github.com)",
@@ -79,8 +78,7 @@
       "Bash(export:*)",
       "Bash(gcloud:*)",
       "Bash(git clean:*)",
-      "Bash(git push --force:*)",
-      "Bash(git push -f:*)",
+      "Bash(git push:*)",
       "Bash(git reset --hard:*)",
       "Bash(helm:*)",
       "Bash(kubectl:*)",
@@ -127,8 +125,5 @@
     "enabled": true,
     "autoAllowBashIfSandboxed": false,
     "allowUnsandboxedCommands": false
-  },
-  "skipWorkflowUsageWarning": true,
-  "theme": "auto",
-  "tui": "fullscreen"
+  }
 }
