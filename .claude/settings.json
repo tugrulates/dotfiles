@@ -34,6 +34,7 @@
       "Bash(git diff-parent:*)",
       "Bash(git diff:*)",
       "Bash(git log:*)",
+      "Bash(git push:*)",
       "Bash(git remote -v:*)",
       "Bash(git restore:*)",
       "Bash(git rev-parse:*)",
@@ -78,7 +79,7 @@
       "Bash(export:*)",
       "Bash(gcloud:*)",
       "Bash(git clean:*)",
-      "Bash(git push:*)",
+      "Bash(git push --force:*)",
       "Bash(git reset --hard:*)",
       "Bash(helm:*)",
       "Bash(kubectl:*)",
@@ -119,11 +120,15 @@
       "Read(**/secrets/**)",
       "Read(.dev.vars)"
     ],
-    "ask": []
+    "ask": [],
+    "blockReadsOutsideWorkingDirectories": true,
+    "blockWritesOutsideWorkingDirectories": true
   },
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": false,
     "allowUnsandboxedCommands": false
-  }
+  },
+  "agentPushNotifEnabled": true,
+  "inputNeededNotifEnabled": true
 }
